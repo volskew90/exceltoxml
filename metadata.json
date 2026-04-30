@@ -1,0 +1,6 @@
+{
+  "name": "HKTR Excel to XML Converter",
+  "description": "Convert HKMA OTC Derivatives Trade Reporting Excel templates to XML format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
